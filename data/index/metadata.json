@@ -1,0 +1,52 @@
+[
+    {
+        "text": "Parkinson's Disease Diagnosis Parkinson's disease is primarily diagnosed through clinical evaluation. There is no single laboratory test that can definitively diagnose Parkinson's disease in all cases. Healthcare professionals may consider a person's medical history, symptoms, neurological examination, and response to certain treatments. Common signs evaluated during a neurological examination may include tremor, slowness of movement, muscle rigidity, balance difficulties, and changes in walking patterns. In some situations, imaging tests or other investigations may be used to help rule out other",
+        "source": "parkinsons_diagnosis.txt",
+        "page": null
+    },
+    {
+        "text": "changes in walking patterns. In some situations, imaging tests or other investigations may be used to help rule out other conditions or support the clinical evaluation. Symptoms may develop gradually and can vary significantly between individuals. Anyone experiencing concerning neurological symptoms should consult a qualified healthcare professional for proper evaluation. This document is for educational purposes only and is not medical advice.",
+        "source": "parkinsons_diagnosis.txt",
+        "page": null
+    },
+    {
+        "text": "Parkinson's Disease: Educational Guide Overview Parkinson's disease is a progressive neurological disorder that primarily affects movement. It is associated with changes in brain regions involved in movement control, including the loss of dopamine-producing neurons in the substantia nigra. Common Motor Symptoms Common motor symptoms may include tremor, bradykinesia (slowness of movement), rigidity, and postural instability. Symptoms and their severity can vary between individuals. Non-Motor Symptoms Non-motor symptoms may include sleep problems, fatigue, constipation, changes in the sense of smell, depression,",
+        "source": "parkinsons_educational_guide.pdf",
+        "page": 1
+    },
+    {
+        "text": "vary between individuals. Non-Motor Symptoms Non-motor symptoms may include sleep problems, fatigue, constipation, changes in the sense of smell, depression, and other changes in mood or autonomic function. Diagnosis Diagnosis is primarily clinical. Healthcare professionals may consider medical history, neurological examination, symptoms, and the overall clinical presentation when evaluating a patient. Treatment and Management Management may include medications, physical therapy, occupational therapy, speech therapy, exercise, and, for selected patients, surgical treatments. Treatment decisions should be individualized and made with qualified",
+        "source": "parkinsons_educational_guide.pdf",
+        "page": 1
+    },
+    {
+        "text": "occupational therapy, speech therapy, exercise, and, for selected patients, surgical treatments. Treatment decisions should be individualized and made with qualified healthcare professionals. Important Safety Note This document is educational material for testing a retrieval-augmented generation application. It is not medical advice, does not diagnose disease, and should not be used to make individual treatment decisions. For health concerns, consult a qualified healthcare professional.",
+        "source": "parkinsons_educational_guide.pdf",
+        "page": 1
+    },
+    {
+        "text": "Living With Parkinson's Disease Lifestyle and supportive strategies may play an important role in managing Parkinson's disease. Regular physical activity may help support mobility, flexibility, strength, and balance. Exercise programs should be appropriate for an individual's condition and abilities. A balanced diet, adequate hydration, and regular sleep may contribute to overall health and well-being. Physical therapy, occupational therapy, and speech therapy may help address movement, daily activity, communication, and swallowing challenges. Support from family members, caregivers, healthcare professionals, and support",
+        "source": "parkinsons_lifestyle.txt",
+        "page": null
+    },
+    {
+        "text": "therapy may help address movement, daily activity, communication, and swallowing challenges. Support from family members, caregivers, healthcare professionals, and support groups may also be beneficial. Because Parkinson's disease affects individuals differently, management strategies should be personalized with guidance from qualified healthcare professionals. This document is for educational purposes only and does not replace professional medical advice.",
+        "source": "parkinsons_lifestyle.txt",
+        "page": null
+    },
+    {
+        "text": "Parkinson's Disease Treatment and Management Parkinson's disease currently has no known cure, but several treatments may help manage symptoms and improve quality of life. Medications may be used to help manage motor symptoms. Common approaches may involve medicines that affect dopamine activity in the brain. Treatment plans vary depending on symptoms, age, overall health, and response to treatment. Physical therapy may help improve mobility, balance, flexibility, strength, and movement. Occupational therapy may help individuals manage daily activities and maintain independence.",
+        "source": "parkinsons_treatment.txt",
+        "page": null
+    },
+    {
+        "text": "may help improve mobility, balance, flexibility, strength, and movement. Occupational therapy may help individuals manage daily activities and maintain independence. Speech therapy may help with speech, communication, and swallowing difficulties that can occur in some individuals. Regular exercise may support mobility, balance, strength, and general well-being. In selected cases, surgical procedures such as deep brain stimulation may be considered by qualified healthcare professionals. Treatment decisions should always be individualized and discussed with qualified healthcare professionals. This document is for educational",
+        "source": "parkinsons_treatment.txt",
+        "page": null
+    },
+    {
+        "text": "qualified healthcare professionals. Treatment decisions should always be individualized and discussed with qualified healthcare professionals. This document is for educational purposes only and is not a substitute for professional medical advice.",
+        "source": "parkinsons_treatment.txt",
+        "page": null
+    }
+]
